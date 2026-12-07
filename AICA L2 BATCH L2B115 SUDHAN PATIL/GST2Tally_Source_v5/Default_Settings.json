@@ -1,0 +1,59 @@
+{
+  "_note": "Office standard settings, used for every company. A client whose ledger names differ gets a file in the clients folder holding only the settings that differ.",
+  "tally_url": "http://localhost:9000",
+  "tally_prime_3_plus": true,
+  "purchase_voucher_type": "Purchase",
+  "debit_note_voucher_type": "Debit Note",
+  "party_group": "Sundry Creditors",
+  "create_missing_party_ledgers": true,
+  "purchase_ledger_by_rate": {
+    "0": "Purchase - Exempt",
+    "5": "Purchase @ 5%",
+    "12": "Purchase @ 12%",
+    "18": "Purchase @ 18%",
+    "28": "Purchase @ 28%",
+    "40": "Purchase @ 40%"
+  },
+  "purchase_return_ledger_by_rate": {
+    "0": "Purchase Return - Exempt",
+    "5": "Purchase Return @ 5%",
+    "12": "Purchase Return @ 12%",
+    "18": "Purchase Return @ 18%",
+    "28": "Purchase Return @ 28%",
+    "40": "Purchase Return @ 40%"
+  },
+  "igst_ledger": "Input IGST",
+  "cgst_ledger": "Input CGST",
+  "sgst_ledger": "Input SGST",
+  "_note_tax_ledgers": "Rate-wise tax ledgers below are used when filled. Key = GST rate of the item. To use one single ledger per tax instead, make them {}.",
+  "igst_ledger_by_rate": {
+    "3": "Input IGST @ 3%",
+    "5": "Input IGST @ 5%",
+    "12": "Input IGST @ 12%",
+    "18": "Input IGST @ 18%",
+    "28": "Input IGST @ 28%",
+    "40": "Input IGST @ 40%"
+  },
+  "cgst_ledger_by_rate": {
+    "3": "Input CGST @ 1.5%",
+    "5": "Input CGST @ 2.5%",
+    "12": "Input CGST @ 6%",
+    "18": "Input CGST @ 9%",
+    "28": "Input CGST @ 14%",
+    "40": "Input CGST @ 20%"
+  },
+  "sgst_ledger_by_rate": {
+    "3": "Input SGST @ 1.5%",
+    "5": "Input SGST @ 2.5%",
+    "12": "Input SGST @ 6%",
+    "18": "Input SGST @ 9%",
+    "28": "Input SGST @ 14%",
+    "40": "Input SGST @ 20%"
+  },
+  "cess_ledger": "Input GST Cess",
+  "round_off_ledger": "Round Off",
+  "round_off_limit": 5,
+  "skip_itc_not_available": true,
+  "skip_reverse_charge": true,
+  "narration_prefix": "Imported from GST portal"
+}

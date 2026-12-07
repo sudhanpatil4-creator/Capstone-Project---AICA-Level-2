@@ -1,0 +1,18 @@
+{"data":{"gstin":"30AAAAA0000A1Z5","rtnprd":"112026","docdata":{
+"b2b":[
+ {"ctin":"30BBBBB1111B1Z2","trdnm":"Goa Hardware Supplies","inv":[
+   {"inum":"GHS/245","typ":"R","dt":"05-11-2026","val":11800,"pos":"30","rev":"N","itcavl":"Y",
+    "items":[{"num":1,"rt":18,"txval":10000,"igst":0,"cgst":900,"sgst":900,"cess":0}]},
+   {"inum":"GHS/251","typ":"R","dt":"12-11-2026","val":16365.5,"pos":"30","rev":"N","itcavl":"Y",
+    "items":[{"num":1,"rt":18,"txval":10000,"igst":0,"cgst":900,"sgst":900,"cess":0},
+             {"num":2,"rt":5,"txval":4157,"igst":0,"cgst":103.93,"sgst":103.93,"cess":0}]}]},
+ {"ctin":"27CCCCC2222C1Z9","trdnm":"Mumbai Paper Mills Pvt Ltd","inv":[
+   {"inum":"MPM-9981","typ":"R","dt":"20-11-2026","val":56000,"pos":"30","rev":"N","itcavl":"Y",
+    "items":[{"num":1,"rt":12,"txval":50000,"igst":6000,"cgst":0,"sgst":0,"cess":0}]},
+   {"inum":"MPM-9990","typ":"R","dt":"25-11-2026","val":5900,"pos":"30","rev":"Y","itcavl":"Y",
+    "items":[{"num":1,"rt":18,"txval":5000,"igst":900,"cgst":0,"sgst":0,"cess":0}]}]}],
+"cdnr":[
+ {"ctin":"27CCCCC2222C1Z9","trdnm":"Mumbai Paper Mills Pvt Ltd","nt":[
+   {"ntnum":"CN-112","typ":"C","dt":"28-11-2026","val":5600,"pos":"30","rev":"N","itcavl":"Y",
+    "items":[{"num":1,"rt":12,"txval":5000,"igst":600,"cgst":0,"sgst":0,"cess":0}]}]}]
+}}}

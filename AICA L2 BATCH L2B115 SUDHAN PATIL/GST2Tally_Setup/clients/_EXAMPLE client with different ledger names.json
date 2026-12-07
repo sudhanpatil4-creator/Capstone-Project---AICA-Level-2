@@ -1,0 +1,13 @@
+{
+  "_note": "EXAMPLE. Rename this file to the company name exactly as in Tally (e.g. 'Mohan Traders.json') and keep only the settings that differ from Default_Settings.json.",
+  "purchase_ledger_by_rate": {
+    "0": "Purchase Nil Rated",
+    "5": "Purchase GST 5%",
+    "18": "Purchase GST 18%"
+  },
+  "cgst_ledger_by_rate": {
+    "5": "CGST Input 2.5%",
+    "18": "CGST Input 9%"
+  },
+  "round_off_ledger": "Rounding Off"
+}
